@@ -6,7 +6,7 @@ AI Smart Chatbot is a full-stack conversational AI application designed to provi
 
 Built using React, Flask, FastAPI, PostgreSQL, and Google Gemini AI, the application combines a modern frontend with separate backend services for authentication, chat management, and AI-powered responses.
 
-🌐 **Live Application:** https://ai-smart-chatbot-frontend.onrender.com
+🌐 **Live Application:** https://ai-smart-chatbot-frontend.onrender.com/
 
 ---
 
